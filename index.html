@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aria.Redli — Моё портфолио</title>
+  <meta name="description" content="Портфолио графического дизайнера Вероники (Aria Redli): графический дизайн, брендинг, визуальная айдентика, иллюстрация и типографика.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/ui/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" aria-label="Aria.Redli — наверх страницы">Aria.Redli</a>
+
+      <button
+        class="burger"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Открыть меню навигации"
+      >
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#about">Обо мне</a></li>
+          <li class="nav__item"><a class="nav__link" href="#directions">Направления</a></li>
+          <li class="nav__item"><a class="nav__link" href="#works">Работы</a></li>
+          <li class="nav__item"><a class="nav__link nav__link--pill" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Портфолио дизайнера &amp; иллюстратора</p>
+        <h1 class="hero__title" id="hero-title">Моё портфолио</h1>
+        <p class="hero__subtitle">Графический дизайн &middot; брендинг &middot; визуальная айдентика</p>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 class="section__title" id="about-heading">Обо мне</h2>
+
+        <div class="about__card">
+          <div class="about__media">
+            <img
+              class="about__photo"
+              src="images/content/avatar.jpg"
+              alt="Вероника (Aria Redli) в очках и рубашке с цветочным узором на улице"
+            >
+          </div>
+
+          <div class="accordion" id="about-accordion">
+            <div class="accordion__item is-open">
+              <h3 class="accordion__header">
+                <button
+                  class="accordion__trigger"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="panel-about"
+                  id="trigger-about"
+                >
+                  <span>Обо мне</span>
+                </button>
+              </h3>
+              <div
+                class="accordion__panel"
+                id="panel-about"
+                role="region"
+                aria-labelledby="trigger-about"
+              >
+                <p>Привет! Меня зовут Вероника (Aria Redli).</p>
+                <p>Я учусь в РГПУ им. Герцена на графического дизайнера. Интересуюсь типографикой, композицией и цветом.</p>
+                <p>В портфолио собраны мои студенческие и личные работы: афиши, макеты, подборы шрифтов, плакаты.</p>
+                <p>Ищу практику и заказы, чтобы расти.</p>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__header">
+                <button
+                  class="accordion__trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="panel-education"
+                  id="trigger-education"
+                >
+                  <span>Образование</span>
+                </button>
+              </h3>
+              <div
+                class="accordion__panel"
+                id="panel-education"
+                role="region"
+                aria-labelledby="trigger-education"
+                hidden
+              >
+                <ul class="accordion__list">
+                  <li>АУГСГиП, графический дизайнер</li>
+                  <li>РГПУ им. А. И. Герцена, 2 курс, Информационные технологии в дизайне</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <h3 class="accordion__header">
+                <button
+                  class="accordion__trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="panel-skills"
+                  id="trigger-skills"
+                >
+                  <span>Навыки и инструменты</span>
+                </button>
+              </h3>
+              <div
+                class="accordion__panel"
+                id="panel-skills"
+                role="region"
+                aria-labelledby="trigger-skills"
+                hidden
+              >
+                <ul class="accordion__list">
+                  <li>Adobe Photoshop</li>
+                  <li>Adobe Illustrator</li>
+                  <li>Adobe InDesign</li>
+                  <li>Figma</li>
+                  <li>Canva</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section directions" id="directions" aria-labelledby="directions-heading">
+      <div class="container">
+        <h2 class="section__title section__title--center" id="directions-heading">Направления</h2>
+
+        <ul class="directions__grid">
+          <li class="direction-card">
+            <span class="direction-card__icon direction-card__icon--star" aria-hidden="true"></span>
+            <h3 class="direction-card__title">Брендинг</h3>
+            <p class="direction-card__text">Логотипы, фирменный стиль, гайдлайны</p>
+          </li>
+
+          <li class="direction-card">
+            <span class="direction-card__icon direction-card__icon--diamond" aria-hidden="true"></span>
+            <h3 class="direction-card__title">Полиграфия</h3>
+            <p class="direction-card__text">Визитки, буклеты, упаковка, постеры</p>
+          </li>
+
+          <li class="direction-card">
+            <span class="direction-card__icon direction-card__icon--circle" aria-hidden="true"></span>
+            <h3 class="direction-card__title">Digital</h3>
+            <p class="direction-card__text">Соцсети, баннеры, презентации</p>
+          </li>
+
+          <li class="direction-card">
+            <span class="direction-card__icon direction-card__icon--diamond" aria-hidden="true"></span>
+            <h3 class="direction-card__title">Иллюстрация</h3>
+            <p class="direction-card__text">Авторские иллюстрации и паттерны</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section works" id="works" aria-labelledby="works-heading">
+      <div class="container">
+        <h2 class="visually-hidden" id="works-heading">Работы</h2>
+
+        <div class="works__block">
+          <h3 class="works__subtitle">Работы (Арты)</h3>
+
+          <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Галерея артов">
+            <button
+              class="carousel__btn carousel__btn--prev"
+              type="button"
+              aria-label="Предыдущий арт"
+            >
+              &#8249;
+            </button>
+
+            <div class="carousel__viewport">
+              <ul class="carousel__track" id="arts-carousel-track">
+                <li class="carousel__slide">
+                  <figure class="carousel__figure">
+                    <img
+                      class="carousel__img"
+                      src="images/content/art-1.jpg"
+                      alt="Арт персонажа со змеями на фоне"
+                    >
+                    <figcaption class="visually-hidden">Арт персонажа со змеями</figcaption>
+                  </figure>
+                </li>
+
+                <li class="carousel__slide">
+                  <figure class="carousel__figure">
+                    <img
+                      class="carousel__img"
+                      src="images/content/art-2.jpg"
+                      alt="Арт рогатого персонажа в зелёной рубашке в клетку среди полок и книг"
+                    >
+                    <figcaption class="visually-hidden">Арт персонажа у полок с книгами</figcaption>
+                  </figure>
+                </li>
+
+                <li class="carousel__slide">
+                  <figure class="carousel__figure">
+                    <img
+                      class="carousel__img"
+                      src="images/content/art-3.jpg"
+                      alt="Арт двух персонажей на фоне старинного здания"
+                    >
+                    <figcaption class="visually-hidden">Арт двух персонажей</figcaption>
+                  </figure>
+                </li>
+
+                <li class="carousel__slide">
+                  <figure class="carousel__figure">
+                    <img
+                      class="carousel__img"
+                      src="images/content/art-4.jpg"
+                      alt="Арт персонажа с длинными ушками в зелёном топе и бежевых штанах"
+                    >
+                    <figcaption class="visually-hidden">Арт персонажа с ушками</figcaption>
+                  </figure>
+                </li>
+
+                <li class="carousel__slide">
+                  <figure class="carousel__figure">
+                    <img
+                      class="carousel__img"
+                      src="images/content/art-5.jpg"
+                      alt="Чёрно-белый скетч портрета персонажа в доспехах"
+                    >
+                    <figcaption class="visually-hidden">Скетч-портрет персонажа</figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              class="carousel__btn carousel__btn--next"
+              type="button"
+              aria-label="Следующий арт"
+            >
+              &#8250;
+            </button>
+          </div>
+        </div>
+
+        <div class="works__block">
+          <h3 class="works__subtitle">Работы Другие</h3>
+
+          <div class="gallery-grid">
+            <article class="project-card">
+              <img
+                class="project-card__img"
+                src="images/content/work-mascot.jpg"
+                alt="Иллюстрация рыже-белого кота — Маскот"
+              >
+              <div class="project-card__overlay">
+                <h4 class="project-card__title">Маскот</h4>
+                <p class="project-card__desc">Персонаж и визуальный маскот</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-card__img"
+                src="images/content/work-faces.jpg"
+                alt="Логотип Faces с масками и многогранником"
+              >
+              <div class="project-card__overlay">
+                <h4 class="project-card__title">Faces</h4>
+                <p class="project-card__desc">Faces — технологический стартап-приложение для быстрого создания листа персонажей в DnD партиях.</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-card__img"
+                src="images/content/work-koi.jpg"
+                alt="Графическая иллюстрация с карпами кои — Рыбки Кои"
+              >
+              <div class="project-card__overlay">
+                <h4 class="project-card__title">Рыбки Кои</h4>
+                <p class="project-card__desc">основы композиции</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-card__img"
+                src="images/content/work-typography.jpg"
+                alt="Типографический плакат Typography"
+              >
+              <div class="project-card__overlay">
+                <h4 class="project-card__title">Типографика</h4>
+                <p class="project-card__desc">финальный плакат</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-heading">
+      <div class="container">
+        <h2 class="contacts__title" id="contacts-heading">Контакты</h2>
+
+        <div class="contacts__grid">
+          <div class="contacts__info">
+            <h3 class="contacts__subtitle">Будем на связи</h3>
+            <p class="contacts__lead">Открыта к учебным проектам, стажировкам и заказам на графический дизайн и иллюстрацию.</p>
+
+            <ul class="contacts__list">
+              <li class="contacts__item">
+                <span class="contacts__label">ВКонтакте</span>
+                <a class="contacts__link" href="https://vk.com/aria_redli" target="_blank" rel="noopener noreferrer">@aria_redli</a>
+              </li>
+              <li class="contacts__item">
+                <span class="contacts__label">Telegram</span>
+                <a class="contacts__link" href="https://t.me/aria_redli" target="_blank" rel="noopener noreferrer">@aria_redli</a>
+              </li>
+              <li class="contacts__item">
+                <span class="contacts__label">E-mail</span>
+                <ul class="contacts__sublist">
+                  <li><a class="contacts__link" href="mailto:veronikast04@mail.ru">veronikast04@mail.ru</a></li>
+                  <li><a class="contacts__link" href="mailto:steninaveronika@gmail.com">steninaveronika@gmail.com</a></li>
+                </ul>
+              </li>
+              <li class="contacts__item">
+                <span class="contacts__label">Телефон</span>
+                <a class="contacts__link" href="tel:+79214434083">+7 (921) 443-40-83</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3 class="contacts__subtitle">Написать сообщение</h3>
+
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="sender-name">Имя</label>
+              <input class="contact-form__input" id="sender-name" name="name" type="text" required placeholder="Как к вам обращаться">
+            </div>
+
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="sender-contact">Почта или Telegram</label>
+              <input class="contact-form__input" id="sender-contact" name="contact" type="text" required placeholder="name@example.com или @username">
+            </div>
+
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="sender-message">Сообщение</label>
+              <textarea class="contact-form__textarea" id="sender-message" name="message" rows="4" required placeholder="Расскажите о задаче или проекте"></textarea>
+            </div>
+
+            <button class="contact-form__btn" type="submit">Отправить сообщение</button>
+            <p class="contact-form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">&copy; Aria.Redli</p>
+      <a class="site-footer__top" href="#top">Наверх &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
